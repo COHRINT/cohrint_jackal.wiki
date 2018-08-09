@@ -2,7 +2,7 @@
 ## Setup
 1. Move all contents of the udev directory to /lib/udev/rules.d
 2. Reload udev rules
-3. build the catkin workspace and source the workspace
+3. build the catkin workspace and source it
 ## GPS
 ## Localinos
 * [Launching Steps](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Launching-Steps)
