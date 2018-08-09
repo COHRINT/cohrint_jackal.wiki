@@ -5,8 +5,8 @@
 3. build the catkin workspace and source the setup.bash
 ## GPS
 ## Localinos
-* Launching Steps
-* Code Documentation
+* [Launching Steps](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Launching-Steps)
+* [Code Documentation]
 * Ground up development
 ## Gladiator IMU
 TODO: calibration
