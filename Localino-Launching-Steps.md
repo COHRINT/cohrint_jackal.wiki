@@ -1,1 +1,2 @@
-Steps to launch the localinos
+# Steps to launch the localinos
+1. 
