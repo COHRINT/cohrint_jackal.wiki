@@ -6,7 +6,7 @@
 ## GPS
 ## Localinos
 * [Launching Steps](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Launching-Steps)
-* 
+* [Launching Steps](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Launching-Steps)
 * [Ground Up Development](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Ground-Up-Development)
 ## Gladiator IMU
 TODO: calibration
