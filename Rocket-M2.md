@@ -1,0 +1,1 @@
+Details for setting up the Rocket M2
