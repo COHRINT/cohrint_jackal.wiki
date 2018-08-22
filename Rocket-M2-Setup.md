@@ -2,7 +2,7 @@ Chain: MSI -> Gig E Switch -> PoE Injector -> Rocket M2
 
 To Set Up M2:
 
-1. Edit the /etc/network/interfaces and restart... sudo service networking/network-manager/resolvconf restart 
+1. Edit the /etc/network/interfaces 
 2. Add:
 
 * allow-hotplug eth0
@@ -10,6 +10,8 @@ To Set Up M2:
 * address 192.168.1.xxx
 * gateway 192.168.1.1
 * netmask 255.255.255.0
+
+and restart... sudo service networking/network-manager/resolvconf restart 
 
 3. Go to 192.168.1.20
 * Disable airMAX if present
