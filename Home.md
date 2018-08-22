@@ -8,9 +8,9 @@
 
 Notes:
 
-Green LED indicates antenna is recieving data
-SUDO terminal permissions wipe upon logout [need for serial]
-dmesg |grep tty to identify USB port
+* Green LED indicates antenna is recieving data
+* SUDO terminal permissions wipe upon logout [need for serial]
+* dmesg |grep tty to identify USB port
 
 ## Localinos
 * [Launching Steps](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Launching-Steps)
