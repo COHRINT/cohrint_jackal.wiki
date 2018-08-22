@@ -13,4 +13,4 @@ TODO: calibration
 
 TODO
 ## Rocket M2
-* [Full Tutorial](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Ground-Up-Development)
+* [Full Tutorial](https://github.com/COHRINT/cohrint_jackal/wiki/Rocket-M2-Setup)
