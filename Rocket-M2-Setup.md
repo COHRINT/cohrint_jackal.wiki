@@ -1,6 +1,6 @@
 Chain: MSI -> Gig E Switch -> PoE Injector -> Rocket M2
 
-To Set Up M2:
+To Set Up M2
 
 1. Edit the /etc/network/interfaces and restart... sudo service networking/network-manager/resolvconf restart 
 2. Add:
