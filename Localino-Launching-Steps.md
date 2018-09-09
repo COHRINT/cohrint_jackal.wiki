@@ -2,7 +2,7 @@
 ```
 $ roslaunch localino traffic.launch
 ```
-2. On each new computer set rosmaster as the base station, set the ROBOT_NAME environment variable and run 
+2. On each computer set the rosmaster as the base station, set the ROBOT_NAME environment variable and with the localino connected run 
 ```
 $ roslaunch localino localino.launch
 ```
