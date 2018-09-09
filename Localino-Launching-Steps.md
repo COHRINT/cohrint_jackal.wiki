@@ -1,4 +1,3 @@
-# Steps to launch the localinos
 1. Start a roscore and on a base station laptop and run 
 ```
 $ roslaunch localino traffic.launch
