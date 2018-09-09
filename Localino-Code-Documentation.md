@@ -2,8 +2,6 @@
 
 To make two localinos communicate there are three processes that must happen. The traffic director node must run on one computer that will serve as a base station for the other two computers that have localinos attached. On each of these computers run the localino_node file. All nodes can be run via roslaunch files in the launch folder.
 
-### Localino Firmware
-
 ### Communication Process Described
 In order to facilitate multiple localinos getting range measurements on a single frequency, all packets being transmitted contain 2 ID numbers. The 1st is the intended receiver ie localino 1 or localino 2... The 2nd is the packet sender. When the localino firmware receives a packet it first checks the intended receiver ID and ignores every packet not intended for itself. It then compares the packet sender ID with the ID of the localino it was expecting to communicate with and will ignore unwanted packets. But in order to keep the localino firmware completely identical between localinos, the ID numbers of all localinos are assigned at runtime. The order of events are as follows:
 
@@ -14,6 +12,9 @@ In order to facilitate multiple localinos getting range measurements on a single
 5. After publishing to its distance topic, the localino informs the traffic director it successfully completed its instruction by publishing to the /meas_complete topic  and passing its name. (This model would allow for multiple frequency channels just by always publishing the name of who completed the measurement. More plumbing is needed on both the traffic director and localino_node to allow this to happen). 
 6. Once the traffic_director is informed that the measurement is complete, it checks the next localino communication combo on its list and instructs the first localino to contact the 2nd. Its communcation combo list is regenerated every time a new localino makes a request to its add_name_traffic service as seen in step 2.
 
+
+### Localino Firmware
+The firmware is organized into 2 modes: Tag and Anchor. A tag starts communication by initially sending out a signal to the anchor. The Anchor first listens for a tag's signal and responds accordingly. 
 
 ### Special Launching Notes
 You can run a localino_node on the same computer as the traffic director if desired. In the rare case that one would want to run more than one localino on the same computer, go to src/localino_node.py and uncomment/comment the lines as instructed in the file. 
