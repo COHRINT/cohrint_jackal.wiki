@@ -1,6 +1,6 @@
 # Localino Code Documentation
 
-To make two localinos communicate there are three processes that must happen. The traffic director node must run on one computer that will serve as a base station for the other two computers that have localinos attached. On each of these computers launch the localino_node. All nodes can be run via roslaunch files in the launch folder.
+To make two localinos communicate there are three processes that must happen. The traffic director node must run on one computer that will serve as a base station for the other two computers that have localinos attached. On each of these computers launch localino_nodes. All nodes can be run via roslaunch files in the launch folder.
 
 ### Communication Process Described
 In order to facilitate multiple localinos getting range measurements on a single frequency, all packets being transmitted contain 2 ID numbers. The 1st is the intended receiver ie localino 1 or localino 2... The 2nd is the packet sender. When the localino firmware receives a packet it first checks the intended receiver ID and ignores every packet not intended for itself. It then compares the packet sender ID with the ID of the localino it was expecting to communicate with and will ignore unwanted packets. But in order to keep the localino firmware completely identical between localinos, the ID numbers of all localinos are assigned at runtime. The order of events are as follows:
