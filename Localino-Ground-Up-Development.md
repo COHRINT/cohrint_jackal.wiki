@@ -6,5 +6,11 @@ The story of localino upbringing is a rather long and arduous one. The overview 
 4) Flash the localino
 
 ## Connecting the IRQ Pin
-If we reference 
+If we reference the following images. We see that PIN 22 is only connected to GND. This is problematic b/c we would like to utilize its signal to indicate that a transmission has been sent or received in our firmware.
+[[/images/LocalinoGND.png]]
+See the following image for the connection we need to make. Solder an external connection as such.
+[[/images/LocalinoConnectIRQ.png]]
+
+## Flash the USB Bootloader
+We cannot by default use the microUSB port on the localino board to flash firmware for the STM32F103C. We are looking for the DFU bootloader. Follow this [guide](https://coytbarringer.com/programming-stm32f103-blue-pill-using-usb-bootloader-platformio/). Specifically Step 3 with OPTION 2. Use generic_boot20_pb0.bin in roger's library. You'll need to solder
 Talk about flashing the localinos with localino/localino.ino
