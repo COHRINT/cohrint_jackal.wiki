@@ -1,6 +1,10 @@
 # Localino Ground Up Development
+The story of localino upbringing is a rather long and arduous one. The overview is the following:
+1) Connect the IRQ pin
+2) Flash the USB bootloader
+3) Set up the DW1000 driver
+4) Flash the localino
 
-Talk about flashing the bootloader onto the localino
-Tips N tricks for flashing the localinos
-Talk about setting up the arduino firmware driver (our library is slightly different)
+## Connecting the IRQ Pin
+If we reference 
 Talk about flashing the localinos with localino/localino.ino
