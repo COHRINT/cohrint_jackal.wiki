@@ -1,5 +1,5 @@
 # Cohrint Jackal Wiki
-## Setup for all packages
+## General Setup (for all packages)
 1. Move all contents of the udev directory to /lib/udev/rules.d
 2. Reload udev rules
 3. build the catkin workspace and source it
