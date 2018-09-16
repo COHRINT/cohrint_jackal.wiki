@@ -6,6 +6,9 @@
 ## GPS
 [As root] usermod -a -G dialout MY_USER_NAME
 
+## Dependencies
+pyserial
+
 Notes:
 
 * Green LED indicates antenna is recieving data
