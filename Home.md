@@ -3,12 +3,13 @@
 1. Move all contents of the udev directory to /lib/udev/rules.d
 2. Reload udev rules
 3. build the catkin workspace and source it
-## GPS
-[As root] usermod -a -G dialout MY_USER_NAME
+
 
 ## Dependencies
 pyserial
 
+## GPS
+[As root] usermod -a -G dialout MY_USER_NAME
 Notes:
 
 * Green LED indicates antenna is recieving data
