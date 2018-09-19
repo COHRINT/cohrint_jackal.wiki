@@ -1,4 +1,4 @@
-*Note: Only 1 localino per computer*
+**Note: Only 1 localino per computer**
 1. After you have done the General Setup (on Home page), on a base station laptop, do the following: 
 - start a roscore
 - start the traffic director with 
