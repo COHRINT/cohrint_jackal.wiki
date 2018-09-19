@@ -1,4 +1,4 @@
-1. After you have done the General Setup (on Home page), start a roscore and on a base station laptop and then start the traffic director by running 
+1. After you have done the General Setup (on Home page), on a base station laptop do the following: start a roscore and start the traffic director with 
 ```
 $ roslaunch localino traffic.launch
 ```
