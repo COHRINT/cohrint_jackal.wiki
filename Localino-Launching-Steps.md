@@ -1,4 +1,4 @@
-1. After you have done the General Setup, start a roscore and on a base station laptop and run 
+1. After you have done the General Setup (on Home page), start a roscore and on a base station laptop and run 
 ```
 $ roslaunch localino traffic.launch
 ```
