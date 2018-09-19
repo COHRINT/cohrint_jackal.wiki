@@ -6,7 +6,10 @@ $ roslaunch localino traffic.launch
 ```
 2. On each computer supporting a localino:
 - be on the same local network as the base station
-- set the rosmaster as the base station, 
+- set the rosmaster as the base station's IP,
+```
+$ export ROS_MASTER_URI=http://BASE_STATION_IP_ADDRESS:11311
+``` 
 - set the ROBOT_NAME environment variable
 - connect a localino and start the localino driver node with  
 ```
