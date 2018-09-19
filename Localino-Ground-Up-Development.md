@@ -1,5 +1,5 @@
 # Localino Ground Up Development
-The story of localino upbringing is a rather long and arduous one. The overview is the following:
+Localino upbringing is rather tedious, but the overview is the following:
 1) Connect the IRQ pin
 2) Flash the USB bootloader
 3) Set up the DW1000 driver
