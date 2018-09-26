@@ -12,11 +12,11 @@ See the following image for the connection we need to make. Solder an external c
 [[/images/LocalinoConnectIRQ.png]]
 
 ## Flash the USB Bootloader
-We cannot by default use the uUSB port on the localino board to flash firmware for the STM32F103C. We are looking for the DFU bootloader. Follow this [guide](https://medium.com/@paramaggarwal/programming-an-stm32f103-board-using-usb-port-blue-pill-953cec0dbc86). Make sure to solder bridge BOOT0, solder bridge the two pads closer to the uUSB hub to create a 0 across BOOT0, this'll allow our python script to write the DFU to the right place in memory. See the following image, and note the following connections:
+We cannot by default use the uUSB port on the localino board to flash firmware for the STM32F103C. We are looking for the DFU bootloader. Follow this [guide](https://medium.com/@paramaggarwal/programming-an-stm32f103-board-using-usb-port-blue-pill-953cec0dbc86). Make sure to solder bridge BOOT0, solder bridge the two pads closer to the uUSB hub to create a 0 across BOOT0, this'll allow our python script to write the DFU to the right place in memory. Use generic_boot20_pb0.bin in roger's library for the dfu binary. See the following image and note the following connections:
 - A9 - RXD
 - A10 - TXD
 - 3V3 - 3V3
 - GND - GND
 [[/images/localinoWiring.JPG]]
- Use generic_boot20_pb0.bin in roger's library. You'll need to solder
+You'll need to solder
 Talk about flashing the localinos with localino/localino.ino
