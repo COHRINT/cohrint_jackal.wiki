@@ -3,7 +3,6 @@ Localino upbringing is rather tedious, but the overview is the following:
 1) Connect the IRQ pin
 2) Flash the USB bootloader
 3) Set up the DW1000 arduino driver
-4) Flash the localino with our firmware
 
 ## Connecting the IRQ Pin
 Referencing the following images, we see that PIN 22 is only connected to GND. This is problematic b/c we would like to utilize the IRQ signal in our firmware to indicate that a transmission has been sent or received.
