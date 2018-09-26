@@ -21,4 +21,5 @@ We cannot by default use the uUSB port on the localino board to flash firmware f
 Make sure to remove the solder bridge across BOOT0 before attempting to flash arduino firmware.
 
 ## Set up the Arduino Environment
-The firmware file that we will compile and flash onto the localino is located in arduino/localino/localino.ino . But for now we need to set up our Arduino environment to use the files in arduino/src when compiling localino.ino. 
+The firmware file that we will compile and flash onto the localino is located in arduino/localino/localino.ino . But for now we need to set up our Arduino environment to use the files in arduino/src when compiling localino.ino. Follow [roger's instructions](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation) under your OS to set up the compiler. 
+
