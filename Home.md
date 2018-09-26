@@ -1,7 +1,8 @@
 # Cohrint Jackal Wiki
 ## General Setup (for all packages)
-1. Move udev files & reload rules (see the top level README)
-2. build the catkin workspace and source it
+1. Clone the repo into the src folder of your catkin workshpace.
+2. Move udev files & reload rules (see the top level README)
+3. build the catkin workspace and source it
 
 
 ## Dependencies
