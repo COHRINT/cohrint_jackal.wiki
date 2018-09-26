@@ -6,7 +6,7 @@ Localino upbringing is rather tedious, but the overview is the following:
 4) Flash the localino with our firmware
 
 ## Connecting the IRQ Pin
-Referencing the following images we see that PIN 22 is only connected to GND. This is problematic b/c we would like to utilize its signal to indicate that a transmission has been sent or received in our firmware.
+Referencing the following images, we see that PIN 22 is only connected to GND. This is problematic b/c we would like to utilize the IRQ signal in our firmware to indicate that a transmission has been sent or received.
 [[/images/LocalinoGND.png]]
 See the following image for the connection we need to make. Solder an external connection as such. This connects our IRQ pin to a pin on the STM32 that our firmware looks for.
 [[/images/LocalinoConnectIRQ.png]]
