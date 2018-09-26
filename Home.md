@@ -23,7 +23,7 @@ Notes:
 ## Gladiator IMU
 Follow the general set up and launch the gladiator node
 ```
-roslaunch gladiator gladiator.launch
+$ roslaunch gladiator gladiator.launch
 ```
 
 
