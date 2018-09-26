@@ -18,5 +18,7 @@ We cannot by default use the uUSB port on the localino board to flash firmware f
 - 3V3 - 3V3
 - GND - GND
 [[/images/localinoWiring.JPG]]
-You'll need to solder
+Make sure to remove the solder bridge across BOOT0 before attempting to flash arduino firmware.
+
+## Set up Arduino Driver
 Talk about flashing the localinos with localino/localino.ino
