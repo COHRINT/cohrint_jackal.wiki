@@ -2,7 +2,8 @@
 Localino upbringing is rather tedious, but the overview is the following:
 1) Connect the IRQ pin
 2) Flash the USB bootloader
-3) Set up the Arduino Environment
+3) Set up the DW1000 arduino driver
+4) Flash the localino with our firmware
 
 ## Connecting the IRQ Pin
 Referencing the following images, we see that PIN 22 is only connected to GND. This is problematic b/c we would like to utilize the IRQ signal in our firmware to indicate that a transmission has been sent or received.
@@ -19,5 +20,5 @@ We cannot by default use the uUSB port on the localino board to flash firmware f
 [[/images/localinoWiring.JPG]]
 Make sure to remove the solder bridge across BOOT0 before attempting to flash arduino firmware.
 
-## Set up Arduino Driver
-Talk about flashing the localinos with localino/localino.ino
+## Set up the Arduino Environment
+The firmware file that we will compile and flash onto the localino is located in arduino/localino/localino.ino . But for now we need to set up our Arduino environment to use the files in arduino/src when compiling localino.ino. 
