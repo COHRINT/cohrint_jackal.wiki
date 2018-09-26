@@ -27,4 +27,4 @@ After setting up the compiler, follow the [instructions](https://github.com/thot
 $ cp -r arduino/src ~/Arduino/arduino-dw1000/
 ```
 This will replace the previous src folder with our own src folder.
-Open localino.ino in the arduino ide and check for compilation. 
+Open localino.ino in the arduino IDE and check for compilation. 
