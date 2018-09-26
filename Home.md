@@ -21,7 +21,11 @@ Notes:
 * [Code Documentation](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Code-Documentation)
 * [Ground Up Development](https://github.com/COHRINT/cohrint_jackal/wiki/Localino-Ground-Up-Development)
 ## Gladiator IMU
-TODO: calibration
+Follow the general set up and launch the gladiator node
+```
+roslaunch gladiator gladiator.launch
+```
+
 
 TODO
 ## Rocket M2
