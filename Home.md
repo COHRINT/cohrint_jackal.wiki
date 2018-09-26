@@ -25,8 +25,5 @@ Follow the general set up and launch the gladiator node
 ```
 $ roslaunch gladiator gladiator.launch
 ```
-
-
-TODO
 ## Rocket M2
 * [Full Tutorial](https://github.com/COHRINT/cohrint_jackal/wiki/Rocket-M2-Setup)
