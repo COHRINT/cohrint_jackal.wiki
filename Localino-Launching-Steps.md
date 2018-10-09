@@ -16,7 +16,7 @@ $ export ROS_MASTER_URI=http://BASE_STATION_IP_ADDRESS:11311
 ```
 $ roslaunch localino localino.launch
 ```
-NOTE if debugging output desired, set the debub argument to true
+NOTE if debugging output is desired, set the debub argument to true
 ```
 $ roslaunch localino localino.launch debug:=true
 ```
