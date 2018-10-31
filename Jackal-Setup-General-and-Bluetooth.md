@@ -1,0 +1,37 @@
+# General Setup
+We cannot install the jackal ros indigo packages without adding the jackal ppa first. Add the following ppa:
+```
+sudo apt-get install 
+```
+Install the following packages
+```
+sudo apt-get install
+```
+Put the ps4 controller in pair mode by pressing the Playstation and Share button. Pair the jackal with the controller
+```
+sudo ds4drv-pair
+```
+NOTE: If you get an error that the controller was paired before, clear the mac address with
+```
+sudo bluez-test-device remove XX:XX:XX:XX:XX:XX
+```
+replacing xx's with the address the ds4drv-pair command gave you. Then repeat the ds4drv-pair command.
+
+To test the jackal connection, start the base
+## Starting the Teleop
+After having paired the controller by following the steps in the General Setup section above, enter the jackal virtual environment by typing:
+```
+jackal
+```
+You should now have a (jackal) before your terminal prompt. Start the jackal base
+```
+roslaunch jackal_base base.launch
+```
+NOTE: Sometimes the controller_node doesn't find the controller because it looks for /dev/input/joy0 but the dual shock can show up as /dev/input/joy1 or ""/joy2. If this happens kill the control_node by overriding it by launching another controller node that looks in the correct place.
+```
+
+``` Luckily, clearpath provides a udev rule. Why the default pkg doesn't use it by default - beats me. We'll change it to look in the correct place. Enter the jackal_control pkg with
+```
+roscd jackal_base/launch
+```
+Edit the 
