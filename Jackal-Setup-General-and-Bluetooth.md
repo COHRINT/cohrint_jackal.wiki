@@ -27,17 +27,13 @@ replacing xx's with the address the ds4drv-pair command gave you. Then repeat th
 
 To test the jackal connection, start the base
 ## Starting the Teleop
-After having paired the controller by following the steps in the General Setup section above, enter the jackal virtual environment by typing:
-```
-jackal
-```
-You should now have a (jackal) before your terminal prompt. Start the jackal base
+Start the jackal base
 ```
 roslaunch jackal_base base.launch
 ```
 NOTE: Sometimes the controller_node doesn't find the controller because it looks for /dev/input/joy0 but the dual shock can show up as /dev/input/joy1 or ""/joy2. If this happens kill the control_node by overriding it by launching another controller node that looks in the correct place.
 ```
-
+roslaunch jackal_control teleop.launch 
 ``` 
 Luckily, clearpath provides a udev rule. Why the jackal control pkg doesn't use it by default - beats me. We'll change it to look in the correct place. We'll point the correct pkg in the right direction
 ```
