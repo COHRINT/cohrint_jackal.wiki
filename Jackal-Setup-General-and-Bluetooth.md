@@ -1,11 +1,14 @@
 # General Setup
 We cannot install the jackal ros indigo packages without adding the jackal ppa first. Add the following ppa:
 ```
-sudo apt-get install 
+wget https://packages.clearpathrobotics.com/public.key -O - | sudo apt-key add -
+sudo sh -c 'echo "deb https://packages.clearpathrobotics.com/stable/ubuntu $(lsb_release -cs) main" > /etc/apt/sources.list.d/clearpath-latest.list'
+sudo apt-get update
 ```
 Install the following packages
 ```
-sudo apt-get install
+sudo apt-get install ros-indigo-jackal-desktop
+sudo apt-get install ros-indigo-jackal-robot
 ```
 Put the ps4 controller in pair mode by pressing the Playstation and Share button. Pair the jackal with the controller
 ```
