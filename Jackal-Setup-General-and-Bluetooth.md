@@ -39,4 +39,4 @@ Edit the
 
 
 ## Functionality Documentation
-On the default jackal, the kernel module hid_generic links the controller as an input. On our custom jackals, the module hid_sony does this. Make sure this module has been loaded, and if not load it. 
+On the default jackal, the kernel module hid_generic links the controller as an input. On our custom jackals, the module hid_sony does this. Make sure this module has been loaded, and if not load it. Note make sure the JACKAL_PS4 env variable is set to 1, to ensure the ps4 config file is loaded and not the ps3. 
