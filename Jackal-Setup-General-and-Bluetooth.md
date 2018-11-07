@@ -36,3 +36,7 @@ Luckily, clearpath provides a udev rule. Why the jackal control pkg doesn't use 
 roscd jackal_base/launch
 ```
 Edit the 
+
+
+## Functionality Documentation
+On the default jackal, the kernel module hid_generic links the controller as an input. On our custom jackals, the module hid_sony does this. Make sure this module has been loaded, and if not load it. 
