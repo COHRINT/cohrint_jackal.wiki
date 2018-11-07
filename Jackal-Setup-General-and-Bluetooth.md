@@ -13,6 +13,7 @@ sudo apt-get install ros-indigo-jackal-robot
 Tell the jackal teleop pkg we're using a ps4 controller.
 ```
 echo 'export JACKAL_PS4=1' >> ~/.bashrc
+source ~/.bashrc
 ```
 Put the ps4 controller in pair mode by pressing the Playstation and Share button. Pair the jackal with the controller
 ```
