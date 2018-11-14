@@ -31,15 +31,7 @@ Start the jackal base
 ```
 roslaunch jackal_base base.launch
 ```
-NOTE: Sometimes the controller_node doesn't find the controller because it looks for /dev/input/joy0 but the dual shock can show up as /dev/input/joy1 or ""/joy2. If this happens kill the control_node by overriding it by launching another controller node that looks in the correct place.
-```
-roslaunch jackal_control teleop.launch 
-``` 
-Luckily, clearpath provides a udev rule. Why the jackal control pkg doesn't use it by default - beats me. We'll change it to look in the correct place. We'll point the correct pkg in the right direction
-```
-roscd jackal_base/launch
-```
-Edit the 
+NOTE: The default udev rule provided by Clearpath is incorrect. We provide a correct udev rule for the sony controllers.
 
 
 ## Functionality Documentation
