@@ -4,6 +4,7 @@
 - [Install ros-indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) (ros-indigo-ros-base)
 - Install git, gcc, g++
 - [create catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) in home folder
+- ``` echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc && source ~/.bahsrc ```
 - Follow Installing Jackal Pkgs section
 - 
 
@@ -18,8 +19,10 @@ Install the following packages
 ```
 sudo apt-get install ros-indigo-jackal-desktop ros-indigo-jackal-robot
 ```
+# Setting Up Telelop Control
 Tell the jackal teleop pkg we're using a ps4 controller.
 ```
+sudo apt-get install python-ds4drv
 echo 'export JACKAL_PS4=1' >> ~/.bashrc
 source ~/.bashrc
 ```
