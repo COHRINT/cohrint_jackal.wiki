@@ -20,7 +20,7 @@ Install the following packages
 sudo apt-get install ros-indigo-jackal-desktop ros-indigo-jackal-robot
 ```
 # Setting Up Telelop Control
-Tell the jackal teleop pkg we're using a ps4 controller.
+Tell the jackal teleop pkg we're using a ps4 controller. NOTE: The Jackal must have finished
 ```
 sudo apt-get install python-ds4drv
 echo 'export JACKAL_PS4=1' >> ~/.bashrc
