@@ -1,4 +1,12 @@
-# General Setup
+# Ground Up Jackal Setup
+- Load Ubuntu 14 onto a new jackal
+- Connect via ethernet & update apt & upgrade pkgs (apt-get update && apt-get upgrade)
+- [Install ros-indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) (ros-indigo-ros-base)
+- Install git, gcc, g++
+- [create catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) in home folder
+- Follow Installing Jackal Pkgs section in this tutorial and retu
+
+# Installing Jackal Pkgs
 We cannot install the jackal ros indigo packages without adding the jackal ppa first. Add the following ppa:
 ```
 wget https://packages.clearpathrobotics.com/public.key -O - | sudo apt-key add -
@@ -7,8 +15,7 @@ sudo apt-get update
 ```
 Install the following packages
 ```
-sudo apt-get install ros-indigo-jackal-desktop
-sudo apt-get install ros-indigo-jackal-robot
+sudo apt-get install ros-indigo-jackal-desktop ros-indigo-jackal-robot
 ```
 Tell the jackal teleop pkg we're using a ps4 controller.
 ```
