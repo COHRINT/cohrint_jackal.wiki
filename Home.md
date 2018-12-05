@@ -1,5 +1,6 @@
 # Cohrint Jackal Wiki
 ## General Setup (for all packages)
+With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
 1. Clone the repo into the src folder of your catkin workshpace.
 2. Move udev files & reload rules (see the top level README)
 3. build the catkin workspace and source it
