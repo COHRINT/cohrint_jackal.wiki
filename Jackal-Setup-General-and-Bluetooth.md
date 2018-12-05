@@ -4,7 +4,8 @@
 - [Install ros-indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) (ros-indigo-ros-base)
 - Install git, gcc, g++
 - [create catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) in home folder
-- Follow Installing Jackal Pkgs section in this tutorial and retu
+- Follow Installing Jackal Pkgs section
+- 
 
 # Installing Jackal Pkgs
 We cannot install the jackal ros indigo packages without adding the jackal ppa first. Add the following ppa:
