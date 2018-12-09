@@ -19,7 +19,7 @@ sudo service resolvconf restart
 ```
 - Open a browser and go to 192.168.1.20 . NOTE: some browsers may indicate a certification error. If using firefox, click on 'Advanced' and follow the instructions [here](https://support.mozilla.org/en-US/kb/error-codes-secure-websites) with the specific error. Proceed if you get a webpage similar to:
 
-(insert image)
+[[/images/airOSLogin.png]]
 
 Login information:  
 **username**: ubnt  
