@@ -39,4 +39,4 @@ NOTE: you may lose connection as the device reconfigures itself, just wait on th
 * In MAIN : Double check that you are connected to the correct network
 - Close your web browser
 - Comment out the additions we made to /etc/network/interfaces
-- # Reboot and attempt to ping google.com
+- Reboot and attempt to ping google.com
