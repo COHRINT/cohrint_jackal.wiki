@@ -1,5 +1,5 @@
 # Cohrint Jackal Wiki
-* Please see Jackal Setup For a tutorial on creating a new jackal.
+* Please see Jackal Setup General and Bluetooth for a tutorial on creating a new jackal.
 * See Repo Setup for instructions on setting up this repo
 ## Repo Setup (for all packages)
 With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
