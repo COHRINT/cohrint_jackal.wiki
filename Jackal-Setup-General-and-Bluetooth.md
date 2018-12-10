@@ -7,6 +7,7 @@
 - ``` echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc && source ~/.bashrc ```
 - Follow Installing Jackal Pkgs section
 - Setup the Rocket M2 by following the steps on the Rocket M2 Setup page
+- Go to the Home page and follow the steps of setting up the cohrint_jackal repo
 # Installing Jackal Pkgs
 We cannot install the jackal ros indigo packages without adding the jackal ppa first. Add the following ppa:
 ```
