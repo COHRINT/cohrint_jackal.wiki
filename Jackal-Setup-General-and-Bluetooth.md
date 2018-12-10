@@ -9,6 +9,11 @@
 - Setup the Rocket M2 by following the steps on the Rocket M2 Setup page
 - Follow the steps in Setting Up Teleop Control
 - Go to the Home page and follow the steps of setting up the cohrint_jackal repo
+- Set up ssh with the following commands
+```
+sudo apt-get install openssh-server
+sudo ufw allow 22
+```
 # Installing Jackal Pkgs
 We cannot install the jackal ros indigo packages without adding the jackal ppa first. Add the following ppa:
 ```
