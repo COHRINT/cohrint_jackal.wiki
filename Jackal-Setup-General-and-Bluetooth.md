@@ -6,8 +6,7 @@
 - [create catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) in home folder
 - ``` echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc && source ~/.bashrc ```
 - Follow Installing Jackal Pkgs section
-- Set up the M
-
+- Setup the Rocket M2 by following the steps on the Rocket M2 Setup page
 # Installing Jackal Pkgs
 We cannot install the jackal ros indigo packages without adding the jackal ppa first. Add the following ppa:
 ```
