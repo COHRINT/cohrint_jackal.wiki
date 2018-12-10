@@ -4,7 +4,7 @@
 - [Install ros-indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) (ros-indigo-ros-base)
 - Install git, gcc, g++
 - [create catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) in home folder
-- ``` echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc && source ~/.bahsrc ```
+- ``` echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc && source ~/.basjrc ```
 - Follow Installing Jackal Pkgs section
 - 
 
