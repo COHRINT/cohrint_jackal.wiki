@@ -10,6 +10,11 @@ cd cohrint_jackal
 sudo cp udev/* /lib/udev/rules.d/
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
+3. Create a virtualenv and install the following packages
+```
+sudo apt-get install python3-pip
+sudo pip3 install pyyaml rospkg pyserial
+```
 3. build the catkin workspace and source it
 
 
