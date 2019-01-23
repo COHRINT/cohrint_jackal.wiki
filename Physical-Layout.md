@@ -1,8 +1,8 @@
 Power Overview:
-```
+
 -Power within the Jackal is distributed by the User Power Board (UPB) in either 5V, 12V, or battery voltage (26V). 
 *Insert Image of UPB*
-```
+
 - Open a browser and go to 192.168.1.20 . NOTE: some browsers may indicate a certification error. If using firefox, click on 'Advanced' and follow the instructions [here](https://support.mozilla.org/en-US/kb/error-codes-secure-websites) with the specific error. Proceed if you get a webpage similar to:
 
 [[/images/airOSLogin.png]]
