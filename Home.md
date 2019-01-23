@@ -1,6 +1,7 @@
 # Cohrint Jackal Wiki
 * Please see Jackal Setup General and Bluetooth for a tutorial on creating a new jackal.
 * See Repo Setup for instructions on setting up this repo
+* [Physical Layout](https://github.com/COHRINT/cohrint_jackal/wiki/Rocket-M2-Setup)
 ## Repo Setup (for all packages)
 With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
 1. Clone the repo into the src folder of your catkin workshpace.
