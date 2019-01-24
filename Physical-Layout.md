@@ -8,6 +8,8 @@ Power Overview:
 *Image of Pin-outs*
 
 Powered Components: 
+*Image of tray*
+
 - **Rocket M2** - The Rocket M2 requires 12V over PoE in order to operate. This power is provided by the UPB through through a mini fit Jr. connector that terminates in a DC barrel jack. This jack is connected to a ethernet dongle that where the power provided by the UPB is provided to the M2 via an ethernet cable and additionally the network connection established by the M2 is portedd to the Gig Ethernet switch. 
 
 - **Gig Ethernet Switch**
