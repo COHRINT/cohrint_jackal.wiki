@@ -8,11 +8,11 @@ Power Overview:
 Powered Components: 
 ![](https://github.com/COHRINT/cohrint_jackal/blob/master/images/JackalTrayLayout.png)
 
-- **Rocket M2** - The Rocket M2 requires 12V over PoE in order to operate. This power is provided by the UPB through through a mini fit Jr. connector that terminates in a DC barrel jack. This jack is connected to a ethernet dongle that where the power provided by the UPB is provided to the M2 via an ethernet cable and additionally the network connection established by the M2 is portedd to the Gig Ethernet switch. 
+- **Rocket M2** - The Rocket M2 requires 12V over PoE in order to operate. This power is provided by the UPB through through a mini fit Jr. connector that terminates in a DC barrel jack. This jack is connected to a ethernet dongle that where the power provided by the UPB is provided to the M2 via an ethernet cable and additionally the network connection established by the M2 is ported to the Gig Ethernet switch. 
 
-- **Gig Ethernet Switch**
-- **DC/DC NUC board**
-
+- **Gig Ethernet Switch** - The ethernet switch requires 5V terminating in a DC barrel jack that is provided by the UPB. 
+- **DC/DC NUC board** - The DC/DC converter board receives battery voltage (26V) from the UPB and converts it to 19V to be supplied to the MSI. The pin configurations for bother the power in and out are different from those on the UPB and are clearly marked on the board. Additionally, the Switch labelled '1' on the board must be set as 'on' in order to get 19V out, without this the board will default to 12V out. 
+- **Additional Components** - Other components on the Jackal such as the Gladiator IMU or the GPS require power over USB. this is supplied either directly via the MSI or from a USB hub.
 Connection to Base:
 
 - The connection from the MSI computer of the Jackal to the base is via a single micro USB cable from the MSI to the MCU board on the base of the Jackal. This connection facilitates all ROS move_base commands to the motors as they are published.
