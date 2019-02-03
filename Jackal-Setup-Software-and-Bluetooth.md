@@ -41,7 +41,7 @@ NOTE: If you get the error **Creating device failed: org.bluez.Error.AlreadyExis
 ```
 sudo bluez-test-device remove XX:XX:XX:XX:XX:XX
 ```
-replacing xx's with the address the ds4drv-pair command gave you. Then repeat the ds4drv-pair command.
+replacing X's with the address the ds4drv-pair command gave you. Then repeat the ds4drv-pair command.
 
 To test the jackal connection, start the base
 ## Starting the Teleop
