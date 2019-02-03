@@ -37,7 +37,7 @@ Put the ps4 controller in pair mode by holding the Playstation and Share button.
 sudo ds4drv-pair
 ```
 NOTE: If you get the error '**Device is not available. No such device.**' Certain kernels do not work with pairing the controller. One kernel that we know works is 4.14.16. Try upgrading your kernel.  
-NOTE: If you get an error that the controller was paired before, clear the mac address with
+NOTE: If you get the error **Creating device failed: org.bluez.Error.AlreadyExists: Already Exists**, clear the mac address with
 ```
 sudo bluez-test-device remove XX:XX:XX:XX:XX:XX
 ```
