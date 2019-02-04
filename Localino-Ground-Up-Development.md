@@ -20,11 +20,8 @@ We cannot by default use the uUSB port on the localino board to flash firmware f
 Make sure to remove the solder bridge across BOOT0 before attempting to flash arduino firmware.
 
 ## Set up the Arduino Environment
-The firmware file that we will compile and flash onto the localino is located in arduino/localino/localino.ino . But for now we need to set up our Arduino environment to use the files in arduino/src when compiling localino.ino. Follow [roger's instructions](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation) under your OS to set up the compiler. Restart your machine for the proper permissions to be set. (If on linux check that you are part of the dialout group) Test that you can compile and upload a simple blink program to the Arduino. Use arduino/test_blink/test_blink.ino . **NOTE you can only flash firmware to the board while the LED on start up is blinking.**
+The firmware file that we will compile and flash onto the localino is located in arduino/localino/localino.ino . But for now we need to set up our Arduino environment to use the files in arduino/src when compiling localino.ino. Follow [roger's instructions](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation) under your OS to set up the compiler. Flashing the localinos has only been tested on Windows. In the Arduino IDE, navigate to the Tools bar and select the Board as "Generic STM32F103C series." Compile the code and hit the upload button. If the IDE cannot find the DFU device, power cycle the localino using the onboard switch. **NOTE you can only flash firmware to the board while the LED on start up is blinking.**
 
-After setting up the compiler, follow the [instructions](https://github.com/thotro/arduino-dw1000) under Installation. We have the master branch of arduino DW1000, but we're a little limited by this driver, so we've made some edits (peer-to-peer comm, multiple frequencies and channels...). We will need to replace some of the src code with modified drivers. Start in the localino directory.
-```
-$ cp -r arduino/src ~/Arduino/arduino-dw1000/
-```
-This will replace the previous src folder with our own src folder.
+After setting up the compiler, follow the [instructions](https://github.com/thotro/arduino-dw1000) under Installation. We have the master branch of arduino DW1000, but we're a little limited by this driver, so we've made some edits (peer-to-peer comm, multiple frequencies and channels...). We need to the dw1000 source code with our custom source code. In Windows Navigate to Arduino/libraries/arduino-dw1000/. Replace the src directory here with the src located in cohrint_jackal/localino/arduino/src. 
+
 Open localino.ino in the arduino IDE and check for compilation.
