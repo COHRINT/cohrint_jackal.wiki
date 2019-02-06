@@ -30,7 +30,7 @@ Enter the login information below, set the country, check the AGREE box and Logi
   - In WIRELESS : do the following
     1. Set 'Wireless Mode' to 'Station'
     2. Next to SSID, click 'Select'
-    3. Click the bubble next to the correct SSID. Scroll to the bottom and click "Select" **Do not select "Lock to AP"**
+    3. Click the bubble next to the correct SSID. Scroll to the bottom and click "Select." **Do not select "Lock to AP"**
     4. Next to WPA Preshared Key: enter password to SSID
     5. Click "Change" at the bottom  (neglect the blue tab, prompting to apply changes for a second)
   - In NETWORK : set the 'Network Mode' to 'Bridge'
