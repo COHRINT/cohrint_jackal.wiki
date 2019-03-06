@@ -5,7 +5,7 @@
 
 ## Running a Jackal
 Upon turning on a jackal it will assume teleop command and be drivable.
-Upon sshing into a jackal <u>you will be set as the rosmaster</u>.
+Upon sshing into a jackal <u>your sshing device be set as the rosmaster</u>.
 To stop the bluebooth teleop control, type the command:
 ```
 kros
