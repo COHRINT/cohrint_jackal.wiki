@@ -11,16 +11,17 @@ To stop the running bluebooth teleop control, type the command:
 kros
 ```
 This will kill all running ros processes and start you off with a clean slate. You will need to enter your password b/c the roscore on startup runs as a root process and needs root permissions to kill.   
+By default your sshing device is the set as the rosmaster, but if that ever changes you can reset your laptop as the rosmaster with: 
+```
+lapm
+```
+for laptop rosmaster.
 To set the **jack**al as the ros**m**aster type
 ```
 jackm
 ```
 for jackal rosmaster.
-If you would ever like to assure that your laptop is the rosmaster type
-```
-lapm
-```
-for laptop rosmaster.
+
 
 ## Repo Setup (for all packages)
 With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
