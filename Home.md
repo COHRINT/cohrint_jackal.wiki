@@ -15,8 +15,8 @@ By default your sshing device is the set as the rosmaster, but if that ever chan
 ```
 lapm
 ```
-for laptop rosmaster.
-Should you need to set the **jack**al as the ros**m**aster type
+for **lap**top ros**m**aster.
+Should you need to set the jackal as the rosmaster type
 ```
 jackm
 ```
