@@ -16,12 +16,11 @@ By default your sshing device is the set as the rosmaster, but if that ever chan
 lapm
 ```
 for laptop rosmaster.
-To set the **jack**al as the ros**m**aster type
+Should you need to set the **jack**al as the ros**m**aster type
 ```
 jackm
 ```
-for jackal rosmaster.
-
+for **jack**al ros**m**aster.
 
 ## Repo Setup (for all packages)
 With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
