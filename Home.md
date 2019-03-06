@@ -10,7 +10,7 @@ To stop the bluebooth teleop control, type the command:
 ```
 kros
 ```
-This will kill all running ros processes and start you off with a clean slate.  
+This will kill all running ros processes and start you off with a clean slate. You will need to enter your password b/c the roscore on startup runs as a root process. 
 To set the jackal as the rosmaster type
 ```
 jackm
