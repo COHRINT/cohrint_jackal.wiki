@@ -2,6 +2,16 @@
 * Please see Jackal Setup General and Bluetooth for a tutorial on creating a new jackal.
 * See Repo Setup for instructions on setting up this repo
 * [Physical Layout](https://github.com/COHRINT/cohrint_jackal/wiki/Physical-Layout)
+
+## Running a Jackal
+Upon turning on a jackal it will assume teleop command and be drivable.
+Upon sshing into a jackal <u>you will be set as the rosmaster</u>.
+To stop the bluebooth teleop control, type the command:
+```
+kros
+```
+This will kill all running ros processes and start you off with a clean slate.
+To launch n
 ## Repo Setup (for all packages)
 With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
 1. Clone the repo into the src folder of your catkin workshpace.
