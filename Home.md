@@ -4,7 +4,7 @@
 * [Physical Layout](https://github.com/COHRINT/cohrint_jackal/wiki/Physical-Layout)
 
 ## Running a Jackal
-Upon turning on a jackal it will assume teleop command and be drivable.
+Upon powering up a jackal it will assume teleop command and be drivable.
 Upon sshing into a jackal <u>your sshing device be set as the rosmaster</u>.
 To stop the bluebooth teleop control, type the command:
 ```
