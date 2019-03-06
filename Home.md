@@ -6,7 +6,7 @@
 ## Running a Jackal
 Upon powering up a jackal, it will assume teleop control via a bluetooth controller.
 Upon sshing into a jackal <u>your sshing device be set as the rosmaster</u>.
-To stop the bluebooth teleop control, type the command:
+To stop the running bluebooth teleop control, type the command:
 ```
 kros
 ```
