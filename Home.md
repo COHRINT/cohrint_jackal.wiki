@@ -10,8 +10,18 @@ To stop the bluebooth teleop control, type the command:
 ```
 kros
 ```
-This will kill all running ros processes and start you off with a clean slate.
-To launch n
+This will kill all running ros processes and start you off with a clean slate.  
+To set the jackal as the rosmaster type
+```
+jackm
+```
+for jackal rosmaster.
+If you would ever like to assure that your laptop is the rosmaster type
+```
+lapm
+```
+for laptop rosmaster.
+
 ## Repo Setup (for all packages)
 With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
 1. Clone the repo into the src folder of your catkin workshpace.
