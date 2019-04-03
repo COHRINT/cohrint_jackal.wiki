@@ -39,8 +39,8 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 3. Install the following packages
 ```
-sudo apt-get install python3-pip
-sudo pip3 install pyyaml rospkg pyserial
+sudo apt-get install python-pip
+sudo pip install pyyaml rospkg pyserial
 ```
 3. build the catkin workspace and source it
 
