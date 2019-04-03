@@ -25,7 +25,7 @@ for **jack**al ros**m**aster.
 ## Repo Setup (for all packages)
 With ROS Installed (See Jackal Ground Up Setup for creating a new jackal)
 1. Clone the repo into the src folder of your catkin workshpace.
-2. Enter the below commands
+2. Enter the following commands
 ```
 cd cohrint_jackal
 git submodule update
