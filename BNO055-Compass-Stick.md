@@ -11,4 +11,7 @@ Changing between fusion and non fusion modes is achieved by writing specific bit
 - **To AMG** - The ethernet switch requires 5V terminating in a DC barrel jack that is provided by the UPB. 
 - **To NDOF** - The DC/DC converter board receives battery voltage (26V) from the UPB and converts it to 19V to be 
 - **Start Stream AMG** - The ethernet switch requires 5V terminating in a DC barrel jack that is provided by the UPB. 
-- **Start Stream NDOF** - The DC/DC converter board receives battery voltage (26V) from the UPB and converts it to 19V to be 
+- **Start Stream NDOF** - The DC/DC converter board receives battery voltage (26V) from the UPB and converts it to 19V to 
+ - **Stop Stream ** 
+
+        0xaa, 0x06, 0x06, 0x00, 0x0d, 0x0a
