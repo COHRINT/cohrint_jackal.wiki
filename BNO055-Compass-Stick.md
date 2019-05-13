@@ -8,5 +8,7 @@ Changing between fusion and non fusion modes is achieved by writing specific bit
 
         0xaa, 0x13, 0x01, 0x16, 0x02, 0x00, 0x01, 0x00, 0x00, 0x28, 0x3d, 0x00, 0x01, 0x01, 0x00, 0x01, 0x10, 0x0d, 0x0a
 
-- **Gig Ethernet Switch** - The ethernet switch requires 5V terminating in a DC barrel jack that is provided by the UPB. 
-- **DC/DC NUC board** - The DC/DC converter board receives battery voltage (26V) from the UPB and converts it to 19V to be 
+- **To AMG** - The ethernet switch requires 5V terminating in a DC barrel jack that is provided by the UPB. 
+- **To NDOF** - The DC/DC converter board receives battery voltage (26V) from the UPB and converts it to 19V to be 
+- **Start Stream AMG** - The ethernet switch requires 5V terminating in a DC barrel jack that is provided by the UPB. 
+- **Start Stream NDOF** - The DC/DC converter board receives battery voltage (26V) from the UPB and converts it to 19V to be 
