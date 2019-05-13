@@ -1,0 +1,3 @@
+The BNO055 has 3 sources of raw data: Accelerometer, Magnetometer, and Gyroscope that can be used with a local fusion algorithm to create a Pose or recorded individually. 
+
+Changing between fusion and non fusion modes is achieved by writing specific bit string constants to the stick. Given that the BNO055 chip's protocol is run through its USB housing, the documented strings do not apply. Instead, use the following strings recorded via Serial Port Monitor for some of the desired commands.  
