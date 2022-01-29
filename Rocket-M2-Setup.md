@@ -1,31 +1,25 @@
 Chain: MSI -> Gig E Switch -> PoE Injector -> Rocket M2
 
-To Set Up M2:
+## Setting up RocketM 2 GHz from Scratch
+The following documents will provide the most information on setting up the RocketM. Essentially, we will be using the RocketM as a wireless adapter to connect to a wireless network. 
 
-- Append the following to /etc/network/interfaces
-```
-allow-hotplug eth0
-iface eth0 inet static
-address 192.168.1.xxx
-gateway 192.168.1.1
-netmask 255.255.255.0
-```
-- Make sure that the computer has a connection with the switch. You should see a orange light on the RJ-45 connector of the computer. If there is no orange light, the error is in hardware, double check that everything is connected. Proceed if you see you see an orange light.
-- Ask SystemV to restart a few processes by entering the following in a terminal. This will reload the file we just edited. 
-```
-sudo service restart networking restart
-sudo service network-manager restart
-sudo service resolvconf restart
-```
+Additionally, an extra (not connected to the robots) RocketM can be used as a router for outdoor testing. This additonal RocketM should be configured in Router mode.
+- [RocketM QuickStart Guide](https://dl.ubnt.com/guides/Rocket_M/RocketM_Series_QSG.pdf)
+- [RocketM Datasheet](https://dl.ubnt.com/datasheets/rocketm/RocketM_DS.pdf)
+
+## Modifying existing connection
+- Connect HDMI cord and mice/keyboard to a jackal with the RocketM connected.
 - Open a browser and go to 192.168.1.20 . NOTE: some browsers may indicate a certification error. If using firefox, click on 'Advanced' and follow the instructions [here](https://support.mozilla.org/en-US/kb/error-codes-secure-websites) with the specific error. Proceed if you get a webpage similar to:
 
 [[/images/airOSLogin.png]]
 
-Enter the login information below, set the country, check the AGREE box and Login.  
+- Enter the login information below, set the country, check the AGREE box and Login.  
 **username**: ubnt  
 **password**: ubnt  
+- Make desired changes as needed
 
-- We will now edit a few configurations on the M2
+### Default COHRINT Settings
+- We will now edit a few configurations on the RocketM
   - In the first tab (to the left of main) : set airMAX priority to 'None' if not already so. Click 'Change'
   - In WIRELESS : do the following
     1. Set 'Wireless Mode' to 'Station'
